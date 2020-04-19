@@ -1,4 +1,4 @@
-![VoiceMeeter Amateur Radio Yaesu FT-991a Voice Transmit](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/vm-overview-voice.png)
+![VoiceMeeter Amateur Radio Yaesu FT-991a Voice Transmit](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-overview-voice.png)
 
 ## Receiving Audio (orange stream)
 1. The audio received by the radio enters the `RX Radio` bus.
