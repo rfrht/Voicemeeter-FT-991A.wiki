@@ -1,4 +1,4 @@
-![VoiceMeeter Amateur Radio Yaesu FT-991a Digital Modes Transmit and receive](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/vm-overview-apps.png)
+![VoiceMeeter Amateur Radio Yaesu FT-991a Digital Modes Transmit and receive](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-overview-apps.png)
 
 In this diagram, let's describe an FT-8 configuration.
 
