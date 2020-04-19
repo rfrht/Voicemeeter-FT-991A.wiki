@@ -1,11 +1,13 @@
-Welcome to the Voicemeeter-FT-991A wiki!
+# Welcome to the Voicemeeter-FT-991A wiki!
 
-# Why use Voicemeeter?
+Here you will find some reference material to get going.
 
-[Install](voicemeeter-install)
+A word of caution: Do **not** skip the Pre-configuration tasks - these are very important, in order to help you make sense of the audio ports that your audio applications will use, and for not losing track of your Voicemeeter Buses too. There are a lot!
 
-[Pre-Configuration tasks](voicemeeter-preconfiguration)
+[1. Install](voicemeeter-install)
 
-[Sample usage: Transmit voice](voice-meeter-991a-voice-chart)
+[2. Pre-Configuration tasks](voicemeeter-preconfiguration)
 
-[Sample usage: Data modes](voice-meeter-991a-data-chart)
+[3. Sample usage: Transmit voice](voice-meeter-991a-voice-chart)
+
+[4. Sample usage: Data modes](voice-meeter-991a-data-chart)
