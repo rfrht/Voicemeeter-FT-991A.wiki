@@ -1,6 +1,10 @@
 Welcome to the Voicemeeter-FT-991A wiki!
 
-[What it is](voice-meeter-991a-introduction)
+# Why use Voicemeeter?
+
+[Install](voicemeeter-install)
+
+[Pre-Configuration tasks](voicemeeter-preconfiguration)
 
 [Sample usage: Transmit voice](voice-meeter-991a-voice-chart)
 
