@@ -1,9 +1,45 @@
 One *very* important thing is to have the Windows audio ports labelled in a way it make sense, so you can choose the right ports when using your applications.
 
 1. Right click your speaker in the system tray, select *Playback Devices*
-2. Look for `USB Audio CODEC` port. That is the port that VoiceMeeter will use to upload the audio to the radio. Double-click it.
+
+![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-01.png)
+
+2. Look for `USB Audio CODEC` port. That is your radio interface, that VoiceMeeter will use to upload the audio to the radio. Double-click it.
+
+![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-02.png)
+
 3. Give it a friendly name. Mine is `FT-991A TX to Radio`. While you are still here, click in *Change Icon* and choose some icon that resembles a radio.
+
+![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-03.png)
+
 4. This is how it should look!
 
+![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-04.png)
 
-Ultimately, your applications will
+While you are still here:
+
+* Rename your `VB-Audio VoiceMeeter AUX VAIO` to `VM TX Audio`
+* Rename `VB-Audio VoiceMeeter VAIO` to `VM Audio Apps`
+
+Set **VM Audio Apps** as the default device, by clicking *Set Default*.
+
+This is how it should look:
+
+![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-05-playback.png)
+
+Rinse and repeat for the other sound devices over there.
+
+Now in **Recording** Tab:
+
+* Rename your `VB-Audio VoiceMeeter AUX VAIO` to `VM RX Radio B2`
+* Rename `VB-Audio VoiceMeeter VAIO` to `VM General B1`
+
+And it should look like:
+
+![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-06-recording.png)
+
+### Why is this important?
+
+When configuring the digital audio for your applications, you will be using the VoiceMeeter interfaces - so it is important that you give meaningful names, so you won't confound or make mistakes. 
+
+**Remember, this is important:** Your applications will be using the VoiceMeeter interfaces, not the radio directly!
