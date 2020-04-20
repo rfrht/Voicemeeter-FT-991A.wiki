@@ -1,4 +1,6 @@
-One *very* important thing is to have the Windows audio ports labelled in a way it make sense, so you can choose the right ports when using your applications.
+# VoiceMeeter Pre-Configuration
+
+One *very* important thing is to have the Windows audio ports labelled in a way it make sense, so you can choose the right ports when using your applications - and to grok them easily when configuring VoiceMeeter.
 
 1. Right click your speaker in the system tray, select *Playback Devices*
 
@@ -37,6 +39,8 @@ Now in **Recording** Tab:
 And it should look like:
 
 ![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-06-recording.png)
+
+Restart your computer.
 
 ### Why is this important?
 
