@@ -2,6 +2,8 @@
 
 One *very* important thing is to have the Windows audio ports labelled in a way it make sense, so you can choose the right ports when using your applications - and to grok them easily when configuring VoiceMeeter.
 
+## Renaming your Audio Devices Instructions.
+
 1. Right click your speaker in the system tray, select *Playback Devices*
 
 ![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-01.png)
