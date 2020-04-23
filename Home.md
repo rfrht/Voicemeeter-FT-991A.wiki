@@ -14,6 +14,8 @@ A word of caution: Do **not** skip the Pre-configuration tasks - these are very 
 
 [5. Tips, tricks, hints, notes and notices](notes)
 
+[6. Going Digital Modes: Configuring Amateur Radio software](voicemeeter-using-with-amateur-software)
+
 [Appendix: Transmit voice](voice-meeter-991a-voice-chart)
 
 [Appendix: Data modes](voice-meeter-991a-data-chart)
