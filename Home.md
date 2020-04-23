@@ -6,8 +6,12 @@ A word of caution: Do **not** skip the Pre-configuration tasks - these are very 
 
 [1. Install](voicemeeter-install)
 
-[2. Pre-Configuration tasks](voicemeeter-preconfiguration)
+[2. Computer Pre-Configuration tasks](voicemeeter-preconfiguration)
 
-[3. Sample usage: Transmit voice](voice-meeter-991a-voice-chart)
+[3. Radio Pre-Configuration tasks](ft-991a-usb-audio-voicemeeter-configuration)
 
-[4. Sample usage: Data modes](voice-meeter-991a-data-chart)
+[4. VoiceMeeter final configuration](voicemeeter-configuration)
+
+[5. Sample usage: Transmit voice](voice-meeter-991a-voice-chart)
+
+[6. Sample usage: Data modes](voice-meeter-991a-data-chart)
