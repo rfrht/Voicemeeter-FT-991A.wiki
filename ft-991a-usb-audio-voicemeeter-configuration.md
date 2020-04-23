@@ -2,8 +2,6 @@
 
 A number of menu configurations must be set in order to the radio receive the computer-generated audio and transmit it properly.
 
-Notice that these settings will **not** inhibit your front port mic - If a PTT event is commanded from the front PTT port, the radio will get the audio from the front port.
-
 ## Audio source & CAT/PTT/MOX routing
 
 | Menu Item | Value | Why |
@@ -15,6 +13,13 @@ Notice that these settings will **not** inhibit your front port mic - If a PTT e
 | 077 FM Pkt Port Select | USB | Toggles between USB port or the DATA/RTTY port (TNCs). We want USB |
 | 106 SSB Mic Select     | REAR | In a CAT/MOX PTT event while in this mode, where does the audio comes from? |
 | 109 SSB Port Select    | USB | Toggles between USB port or the DATA/RTTY port (TNCs). We want USB |
+
+### IMPORTANT AND FRIGGIN READ AND UNDERSTAND THIS
+Notice that these settings **will inhibit your front port mic**. 
+
+**However**, it is possible to have the front mic port available as well - Move the `Mic Select` clauses to `MIC`. But, if you command a TX event via CAT command, the radio will expect audio from the *front* port. **If the TX event comes from the footswitch or Digital Vox, then it still transmits from the USB port**.
+
+Then, if you won't be using CAT for voice TX (using Digital Vox or Footswitch instead), it is 100% OK to leave clauses 045, 074 and 109 in `MIC`. I do (since I have a footswitch).
 
 ## VOX
 | Menu Item | Value | Why |
