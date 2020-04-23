@@ -1,8 +1,8 @@
 # Welcome to the Voicemeeter-FT-991A wiki!
 
-Here you will find some reference material to get going.
+Here you will find some reference material to get going. Spare yourself some 30 minutes - 1 hour to set this up.
 
-A word of caution: Do **not** skip the Pre-configuration tasks - these are very important, in order to help you make sense of the audio ports that your audio applications will use, and for not losing track of your Voicemeeter Buses too. There are a lot!
+A word of advice: Do not skip **any** steps - these are very important, in order to help you configure the Radio, the Computer and Windows audio - and make sense of the audio ports that your audio applications will use, and for not losing track of your Voicemeeter Buses too.
 
 [1. Install](voicemeeter-install)
 
