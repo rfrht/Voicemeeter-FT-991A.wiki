@@ -2,7 +2,7 @@
 
 Easiest step!!!
 
-Download Voicemeeter from [https://www.vb-audio.com/Voicemeeter/banana.htm](https://www.vb-audio.com/Voicemeeter/banana.htm)
+Download - and install - Voicemeeter from [https://www.vb-audio.com/Voicemeeter/banana.htm](https://www.vb-audio.com/Voicemeeter/banana.htm)
 
 Next up:
 
