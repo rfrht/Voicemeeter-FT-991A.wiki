@@ -12,6 +12,8 @@ A word of caution: Do **not** skip the Pre-configuration tasks - these are very 
 
 [4. VoiceMeeter final configuration](voicemeeter-configuration)
 
-[5. Sample usage: Transmit voice](voice-meeter-991a-voice-chart)
+[5. Tips, tricks, hints, notes and notices](notes)
 
-[6. Sample usage: Data modes](voice-meeter-991a-data-chart)
+[Appendix: Transmit voice](voice-meeter-991a-voice-chart)
+
+[Appendix: Data modes](voice-meeter-991a-data-chart)
