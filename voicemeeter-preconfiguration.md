@@ -1,4 +1,4 @@
-# VoiceMeeter Pre-Configuration
+# VoiceMeeter and Computer Audio Pre-Configuration
 
 One *very* important thing is to have the Windows audio ports labelled in a way it make sense, so you can choose the right ports when using your applications - and to grok them easily when configuring VoiceMeeter.
 
