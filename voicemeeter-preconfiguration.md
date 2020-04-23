@@ -49,3 +49,7 @@ Restart your computer.
 When configuring the digital audio for your applications, you will be using the VoiceMeeter interfaces - so it is important that you give meaningful names, so you won't confound or make mistakes. 
 
 **Remember, this is important:** Your applications will be using the VoiceMeeter interfaces, not the radio directly!
+
+Next step:
+
+[3. Radio Pre-Configuration tasks](ft-991a-usb-audio-voicemeeter-configuration)
