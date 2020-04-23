@@ -52,4 +52,4 @@ When configuring the digital audio for your applications, you will be using the 
 
 Next step:
 
-[3. Radio Pre-Configuration tasks](ft-991a-usb-audio-voicemeeter-configuration)
+## [3. Radio Pre-Configuration tasks](ft-991a-usb-audio-voicemeeter-configuration)
