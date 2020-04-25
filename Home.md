@@ -1,6 +1,6 @@
-# Welcome to the Voicemeeter-FT-991A wiki!
+# Installing and Configuring VoiceMeeter Banana for your Amateur Radio Station
 
-Here you will find some reference material to get going. Spare yourself some 30 minutes - 1 hour to set this up.
+Here you will find some reference material to get going. Spare yourself some 30 minutes to 1 hour to set this up.
 
 A word of caution: Do not skip **any** steps - these are very important, in order to help you configure the Radio, the Computer and Windows audio - and make sense of the audio ports that your audio applications will use, and for not losing track of your VoiceMeeter Buses too.
 
