@@ -25,7 +25,7 @@ Now, move to the `HARDWARE OUT` side, next to `A1`, `A2`,  and `A3` selectors.
 In my example:
 
 * `A1` bus goes to my headset; 
-* `A2  is responsible for sending the audio to the radio for transmission;
+* `A2` is responsible for sending the audio to the radio for transmission;
 * `A3` is the built-in laptop speaker.
 
 Let's configure it.
