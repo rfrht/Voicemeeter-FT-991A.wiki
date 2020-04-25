@@ -47,6 +47,19 @@ In order to be able to easily identify what's each bus/slider for, you can just 
 
 *Labeling the Input and Outputs - Hot areas identified by star*
 
+# Starting Automatically
+
+After all this set-up, now it's time to configure VoiceMeeter to start automatically on Windows startup.
+Remember, you made the decision to use VoiceMeeter to manager your audio; if it is not running, the audio routing and control will not work.
+
+1. Click on Menu Button
+2. Check/tick the clause `System Tray (Run at Startup)`
+3. Check/tick the clause `Show App On Startup`
+
+![Configuring VoiceMeeter for automatic startup on system boot](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/voicemeeter-initial-setup-4.png)
+
+*Configuring VoiceMeeter for automatic startup on system boot*
+
 Coming up:
 
 ## [5. Tips, tricks, hints, notes and notices](notes)
