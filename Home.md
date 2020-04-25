@@ -16,6 +16,6 @@ A word of caution: Do not skip **any** steps - these are very important, in orde
 
 [6. Going Digital Modes: Configuring Amateur Radio software](voicemeeter-using-with-amateur-software)
 
-[Appendix: Transmit voice](voice-meeter-991a-voice-chart)
+[Appendix: Transmit voice settings](voice-meeter-991a-voice-chart)
 
-[Appendix: Data modes](voice-meeter-991a-data-chart)
+[Appendix: Data/digital modes settings](voice-meeter-991a-data-chart)
