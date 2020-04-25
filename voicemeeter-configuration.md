@@ -52,7 +52,7 @@ In order to be able to easily identify what's each bus/slider for, you can just 
 You do not want a laggy sound and entering late on a pile-up because of processing delays. So there are a few tweaks to keep VoiceMeeter as snappy as possible.
 
 1. Go to the **Menu** button, select **System Settings/Options**
-2. Ensure that you have *all* sampling rates (SR) harmonized in 44100 Hz (see below red square). If one of them is not, go back to the [previous step](/rfrht/Voicemeeter-FT-991A/wiki/voicemeeter-preconfigurationn) and fix it.
+2. Ensure that you have *all* sampling rates (SR) harmonized in 44100 Hz (see below red square). If one of them is not, go back to the [previous step](/rfrht/Voicemeeter-FT-991A/wiki/voicemeeter-preconfiguration) and fix it.
 3. Change the **Buffering WDM** to `384`
 4. Change the **WDM Input Exclusive Mode** to `Yes`
 5. Ensure that the **Preferred Main Sample Rate** is `44100Hz`.
