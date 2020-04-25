@@ -1,8 +1,8 @@
 # Installing and Configuring VoiceMeeter Banana for your Amateur Radio Station
 
-Here you will find some reference material to get going. Spare yourself some 30 minutes to 1 hour to set this up.
+Here you will find detailed instructions on how to properly set up VoiceMeeter - In a way you can make sense of it. Spare yourself some 30 minutes to 1 hour to set this up.
 
-A word of caution: Do not skip **any** steps - these are very important, in order to help you configure the Radio, the Computer and Windows audio - and make sense of the audio ports that your audio applications will use, and for not losing track of your VoiceMeeter Buses too.
+A word of caution: Do not skip **any** steps - Read this fancy manual. These instructions are very important, in order to help you configure the Radio, the Computer and Windows audio - and make sense of the audio ports that your audio applications will use, and for not losing track of your VoiceMeeter Buses too.
 
 [1. Install](voicemeeter-install)
 
