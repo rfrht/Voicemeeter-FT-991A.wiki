@@ -1,5 +1,17 @@
 # Tips, tricks, hints, notes and notices
 
+### What about Windows Mixer?
+By using VoiceMeeter you will no longer using the Windows mixer (that one you right-click on the system tray)
+
+### Input levels, gain, overload
+Monitor the input / drive level by monitoring the bargraph near to the sliders. If your audio is getting into the red zone, it *is* overdriven and causing distortion. Make your audio make trips at most within the green area of the bargraph. 
+
+This is especially critical if you are doing digital modes - a distorted signal means that the remote station probably won't be able to decode your signal because of the distortion. Configure it in tandem with the radio's ALC meter.
+
+For example, I have an microphone that is way too hot; and I have set its gain to -15 dB (you can see it in screenshots)
+
+Conversely, my headset isn't super sensitive; so I give it a lot more oomph (see slider in bus A1) in order to be able to give extra volume on faint/filtered signals, besides of being able to control the volume on the headset built-in volume control.
+
 ### PTT
 Ensure (again) that you have properly understood the [PTT & Port settings](/rfrht/Voicemeeter-FT-991A/wiki/ft-991a-usb-audio-voicemeeter-configuration#important-and-friggin-read-and-understand-this) and its implications. If is there some question, file an issue or look me up in QRZ.com (PY2RAF) and drop me an e-mail - I'll be more than happy to help.
 
