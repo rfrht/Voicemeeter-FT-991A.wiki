@@ -16,7 +16,9 @@ One *very* important thing is to have the Windows audio ports labelled in a way 
 
 ![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-03.png)
 
-4. This is how it should look!
+4. Now, move to the **Advanced tab**. In **Default Format**, set the value `16 bit, 44100 Hz (CD Quality)`
+
+5. This is how it should look!
 
 ![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-04.png)
 
@@ -31,7 +33,7 @@ This is how it should look:
 
 ![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-05-playback.png)
 
-Rinse and repeat for the other sound devices over there.
+Rinse and repeat for **all** other sound devices over there.
 
 Now in **Recording** Tab:
 
@@ -46,9 +48,11 @@ Restart your computer.
 
 ### Why is this important?
 
-When configuring the digital audio for your applications, you will be using the VoiceMeeter interfaces - so it is important that you give meaningful names, so you won't confound or make mistakes. 
+Actually, the most important step here is harmonize every device to 44100 Hz/16 bit sampling rate. If you have different sampling rates, Windows and VoiceMeeter will have to add an extra step converting the audio stream to the target sampling rate - which adds up to the audio latency and CPU usage. And we don't want it.
 
-**Remember, this is important:** Your applications will be using the VoiceMeeter interfaces, not the radio directly!
+With regards to interface renaming, it is important that you give meaningful names, so you won't confound or make mistakes.
+
+**Remember, this is important:** Your applications will be using the VoiceMeeter interfaces, not the radio interfaces directly!
 
 Next step:
 
