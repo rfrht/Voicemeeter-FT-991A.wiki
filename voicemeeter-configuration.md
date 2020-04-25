@@ -47,6 +47,20 @@ In order to be able to easily identify what's each bus/slider for, you can just 
 
 *Labeling the Input and Outputs - Hot areas identified by star*
 
+# Delay/lag control, Sampling Rate double-check
+
+You do not want a laggy sound and entering late on a pile-up because of processing delays. So there are a few tweaks to keep VoiceMeeter as snappy as possible.
+
+1. Go to the **Menu** button, select **System Settings/Options**
+2. Ensure that you have *all* sampling rates (SR) harmonized in 44100 Hz (see below red square). If one of them is not, go back to the [previous step](/rfrht/Voicemeeter-FT-991A/wiki/ft-991a-usb-audio-voicemeeter-configuration) and fix it.
+3. Change the **Buffering WDM** to `384`
+4. Change the **WDM Input Exclusive Mode** to `Yes`
+5. Ensure that the **Preferred Main Sample Rate** is `44100Hz`.
+
+![VoiceMeeter - Lag and delay control; harmonizing Sampling Rate](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/voicemeeter-options.png)
+
+*Lag and delay control; harmonizing Sampling Rate*
+
 # Starting Automatically
 
 After all this set-up, now it's time to configure VoiceMeeter to start automatically on Windows startup.
