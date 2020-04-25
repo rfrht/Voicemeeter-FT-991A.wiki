@@ -1,8 +1,8 @@
 # Configuring VoiceMeeter
 
-## Defining the Input & Output devices and Buses
+# Defining the Input & Output devices and Buses
 
-### The Input Bus
+## The Input Bus
 In my example, I will be using:
 
 * HARDWARE INPUT 1: Radio Output (what the radio is receiving from the antenna)
@@ -19,7 +19,7 @@ In my example, I will be using:
 
 *Configuring Input Devices*
 
-### The Output Bus
+## The Output Bus
 Now, move to the `HARDWARE OUT` side, next to `A1`, `A2`,  and `A3` selectors.
 
 In my example, the `A1` bus goes to my headset; the `A2  is responsible for sending the audio to the radio for transmission, and the `A3` is the built-in laptop speaker.
@@ -32,6 +32,15 @@ In my example, the `A1` bus goes to my headset; the `A2  is responsible for send
 
 *Configuring Output Devices*
 
-## Giving meaningful names to it
+# Giving meaningful names to it
+This is also *very* important - And also useful. Give name to each of those inputs, outputs and *sliders*.
+
+In order to be able to easily identify what's each bus/slider for, you can just **right-click** over the hot area and give it some meaningful to me. I have identified the hot areas with a red star. Remember, it's *right-click* and not the standard left-click. Give some good name to each of them.
+
+![VoiceMeeter - Labeling the Inputs and Outputs](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/voicemeeter-initial-setup-3.png)
+
+*Labeling the Input and Outputs - Hot areas identified by star*
+
+Coming up:
 
 ## [5. Tips, tricks, hints, notes and notices](notes)
