@@ -22,7 +22,13 @@ In my example, I will be using:
 ## The Output Bus
 Now, move to the `HARDWARE OUT` side, next to `A1`, `A2`,  and `A3` selectors.
 
-In my example, the `A1` bus goes to my headset; the `A2  is responsible for sending the audio to the radio for transmission, and the `A3` is the built-in laptop speaker.
+In my example:
+
+* `A1` bus goes to my headset; 
+* `A2  is responsible for sending the audio to the radio for transmission;
+* `A3` is the built-in laptop speaker.
+
+Let's configure it.
 
 1. Click on `A1`. Select your preferred audio output device. In my case, it is my headphone. WDM option.
 2. Click on `A2`. Select `FT-991A TX Audio`. The WDM, as usual.
