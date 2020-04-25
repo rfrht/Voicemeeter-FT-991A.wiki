@@ -6,21 +6,23 @@ One *very* important thing is to have the Windows audio ports labelled in a way 
 
 1. Right click your speaker in the system tray, select *Playback Devices*
 
-![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-01.png)
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-01.png)
 
 2. Look for `USB Audio CODEC` port. That is your radio interface, that VoiceMeeter will use to upload the audio to the radio. Double-click it.
 
-![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-02.png)
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-02.png)
 
 3. Give it a friendly name. Mine is `FT-991A TX to Radio`. While you are still here, click in *Change Icon* and choose some icon that resembles a radio.
 
-![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-03.png)
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-03.png)
 
 4. Now, move to the **Advanced tab**. In **Default Format**, set the value `16 bit, 44100 Hz (CD Quality)`
 
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-sampling.png)
+
 5. This is how it should look!
 
-![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-04.png)
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-04.png)
 
 While you are still here:
 
@@ -31,7 +33,7 @@ Set **VM Audio Apps** as the default device, by clicking *Set Default*.
 
 This is how it should look:
 
-![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-05-playback.png)
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-05-playback.png)
 
 Rinse and repeat for **all** other sound devices over there.
 
@@ -42,7 +44,7 @@ Now in **Recording** Tab:
 
 And it should look like:
 
-![](https://github.com/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-06-recording.png)
+![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-06-recording.png)
 
 Restart your computer.
 
@@ -52,7 +54,7 @@ Actually, the most important step here is harmonize every device to 44100 Hz/16 
 
 With regards to interface renaming, it is important that you give meaningful names, so you won't confound or make mistakes.
 
-**Remember, this is important:** Your applications will be using the VoiceMeeter interfaces, not the radio interfaces directly!
+**Remember, this is important:** Your applications will be using the VoiceMeeter interfaces, not the radio interfaces directly! We will explain in an latter chapter.
 
 Next step:
 
