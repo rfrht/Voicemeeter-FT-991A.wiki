@@ -12,6 +12,14 @@ For example, I have an microphone that is way too hot; and I have set its gain t
 
 Conversely, my headset isn't super sensitive; so I give it a lot more oomph (see slider in bus A1) in order to be able to give extra volume on faint/filtered signals, besides of being able to control the volume on the headset built-in volume control.
 
+### Updates
+VoiceMeeter new version install require you to first *uninstall* the current version and then reinstall the new version. `>_<` argh, yes. A side effect for that is... Almost disastrous.
+
+1. It will undo the VoiceMeeter interface Renaming that you did for VoiceMeeter interfaces
+2. It will undo the Sound Interface configuration that you did in your softwares.
+
+Unless you want real hard the newer and greater version, you will probably spare yourself the hassle of following closely new versions.
+
 ### PTT
 Ensure (again) that you have properly understood the [PTT & Port settings](/rfrht/Voicemeeter-FT-991A/wiki/ft-991a-usb-audio-voicemeeter-configuration#important-and-friggin-read-and-understand-this) and its implications. If is there some question, file an issue or look me up in QRZ.com (PY2RAF) and drop me an e-mail - I'll be more than happy to help.
 
