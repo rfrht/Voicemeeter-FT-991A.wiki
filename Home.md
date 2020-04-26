@@ -1,7 +1,11 @@
 # Installing and Configuring VoiceMeeter Banana for your Amateur Radio Station
 
 ## Why VoiceMeeter?
-In the verge of several available digital modes, digital voice etc., the audio routing can become a nightmare, like *which interface should I choose for this audio stream?* or *How do I do FT-8 without listening to the whistles while listening to music?* Or *how do my Youtube or computer sounds does not end in my transmitted signals?*
+In the verge of several available digital modes, digital voice etc., the audio routing can become a nightmare, like 
+
+* *which interface should I choose for this audio stream?* or 
+* *How do I do FT-8 without listening to the whistles while listening to music?* Or 
+* *How do my Youtube or computer sounds does not end in my transmitted signals?*
 
 Needless to say different requirements for different software and different modes.
 
