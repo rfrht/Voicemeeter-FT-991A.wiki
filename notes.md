@@ -29,4 +29,10 @@ How do I engage the transmit mode when using my USB audio? You can either use **
 ### CAT, Apps and VoiceMeeter buttons
 As soon you fire a software that will control the radio via CAT, it will take exclusive control of the serial port and will inhibit the CAT commands from the Macro Buttons.
 
+### How do I sound?
+Make use of the [MONI](https://github.com/rfrht/FT991A-PAT/wiki/appendix-ft-991-a-menu-settings#moni) or some nearby SDR to check how are you effectively transmitting!
+
+### Digital Modes & EQ
+As you might have noticed, VoiceMeeter provides extensive audio capabilities - including audio transformation, processing and equalizing. **Remember to disable the EQ settings when operating digital modes**!
+
 ## [6. Going Digital Modes: Configuring Amateur Radio software](voicemeeter-using-with-amateur-software)
