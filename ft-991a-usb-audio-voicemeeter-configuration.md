@@ -6,12 +6,12 @@ A number of menu configurations must be set in order to the radio receive the co
 
 | Menu Item | Value | Why |
 | --- | --- | --- |
-| 045 AM Mic Select      | REAR | In a CAT/MOX PTT event while in this mode, where does the audio comes from? |
+| 045 AM Mic Select      | REAR | In a CAT/MOX TX event while in this mode, where does the audio comes from? |
 | 048 AM Port Select     | USB | Toggles between USB port or the DATA/RTTY port (TNCs). We want USB |
 | 072 Data Port Select   | USB | Toggles between USB port or the DATA/RTTY port (TNCs). We want USB |
-| 074 FM Mic Select      | REAR | In a CAT/MOX PTT event while in this mode, where does the audio comes from? |
+| 074 FM Mic Select      | REAR | In a CAT/MOX TX event while in this mode, where does the audio comes from? |
 | 077 FM Pkt Port Select | USB | Toggles between USB port or the DATA/RTTY port (TNCs). We want USB |
-| 106 SSB Mic Select     | REAR | In a CAT/MOX PTT event while in this mode, where does the audio comes from? |
+| 106 SSB Mic Select     | REAR | In a CAT/MOX TX event while in this mode, where does the audio comes from? |
 | 109 SSB Port Select    | USB | Toggles between USB port or the DATA/RTTY port (TNCs). We want USB |
 
 ### IMPORTANT AND FRIGGIN READ AND UNDERSTAND THIS
