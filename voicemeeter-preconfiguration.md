@@ -24,6 +24,8 @@ One *very* important thing is to have the Windows audio ports labelled in a way 
 
 ![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-04.png)
 
+Rinse and repeat for **all** other sound devices over there (especially unifying the sample rate to 44100 Hz). Some devices might not support 44.1 kHz sampling rate, it is okay to leave it at its setting.
+
 While you are still here:
 
 * Rename your `VB-Audio VoiceMeeter AUX VAIO` to `VM TX Audio`
@@ -34,8 +36,6 @@ Set **VM Audio Apps** as the default device, by clicking *Set Default*.
 This is how it should look:
 
 ![](/rfrht/Voicemeeter-FT-991A/blob/master/images/wiki/vm-rename-05-playback.png)
-
-Rinse and repeat for **all** other sound devices over there.
 
 Now in **Recording** Tab:
 
