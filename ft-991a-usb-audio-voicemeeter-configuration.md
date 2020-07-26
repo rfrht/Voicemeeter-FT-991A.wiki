@@ -24,7 +24,7 @@ Then, if you won't be using CAT for voice TX (using Digital Vox or Footswitch in
 ## VOX
 | Menu Item | Value | Why |
 | --- | --- | --- |
-| 142 Vox Select | DATA | Otherwise, the radio will expect the audio to trigger the VOX mode from the front Mic port | 
+| 142 Vox Select | DATA | Otherwise, the radio will expect the audio to trigger the VOX mode to come from the front Mic port | 
 | 146 Data Vox Gain | 90 | I found the Digital VOX to be few sensitive - so crank up and avoid drops in middle words | 
 | 147 Data Vox Delay | 1200 | This is for how long VOX stays active (in milisseconds; meaning 1.2s) after last peak stimuli - For how long VOX stays up after last voice peak. Having for too short, you are going to be cut on short silences and umm/errr/ahhh etc; too high vox stays on for a long time after you stop talking. |
 
