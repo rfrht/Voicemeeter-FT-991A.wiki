@@ -4,7 +4,7 @@
 By using VoiceMeeter you will no longer using the Windows mixer (that one you right-click on the system tray)
 
 ### Broken Audio
-First thing, ensure that you have harmonized every device in the highest possible Sampling rate. Issue persists? Use the `KS` audio drivers instead of `WDM` whenever possible/feasible (tips hat to Gustavo PY2MSR).
+First thing, ensure that you have harmonized every device in the highest possible Sampling rate. Issue persists? Use the `KS` audio drivers instead of `WDM` whenever possible/feasible. Do you have a USB Hub? That can be the culprit too. Try connecting your radio direct to the PC, avoiding the USB hub (tips hat to Gustavo PY2MSR).
 
 ### Input levels, gain, overload
 Monitor the input / drive level by monitoring the bargraph near to the sliders. If your audio is getting into the red zone, it *is* overdriven and causing distortion. Make your audio make trips at most within the green area of the bargraph. 
