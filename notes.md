@@ -7,9 +7,11 @@ By using VoiceMeeter you will no longer using the Windows mixer (that one you ri
 * First thing, ensure that you have harmonized every device in the highest possible Sampling rate.
 * Issue persists? Use the `KS` audio drivers instead of `WDM` whenever possible/feasible.
 * Still cracking? Use the `MME` drivers instead
+* Still weird? This might be linked to the `A1` Hardware Out settings. That is the master and influences everything else. Try other settings in this output.
 * Problem still happening? Do you have a USB Hub? That can be the culprit too. Try connecting your radio direct to the PC, avoiding the USB hub. 
+* Everything else failed? Check [VoiceMeeter forum](https://forum.vb-audio.com/viewtopic.php?f=6&t=451&sid=87b43d0a90f35129c24c293bbfe1d742) for other insights.
 
-Thanks to Gustavo PY2MSR for the investigation and provided feedback too! `o/`
+Thanks to [Gustavo PY2MSR](https://www.qrz.com/db/PY2MSR) & [Shawn KU0D](https://www.qrz.com/db/PY2MSR) for the investigation and provided feedback too! `o/`
 
 ### Latency
 I found that the `MME` drivers in `A1-A3` RX buses adds extra latency. Prefer KS mode; then WDM. Last; if everything else fails, MME.
