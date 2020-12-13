@@ -1,5 +1,7 @@
 # Installing and Configuring VoiceMeeter Banana for your Amateur Radio Station
 
+## [Video demo](https://www.youtube.com/watch?v=UWEsG-L3iVU)
+
 ## Why VoiceMeeter?
 In the verge of several available digital modes, digital voice etc., the audio routing can become a nightmare, like 
 
