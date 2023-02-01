@@ -3,6 +3,9 @@
 ### What about Windows Mixer?
 By using VoiceMeeter you will no longer using the Windows mixer (that one you right-click on the system tray)
 
+### COM ports higher than COM9
+[Matt AL0R](https://www.qrz.com/db/AL0R) pointed that he wasn't able to configure his COM port - which is higher than COM9, in his case, COM13. Please refer to the proper syntax in `setup.cmd` file for these high number COM ports.
+
 ### Broken Audio
 * First thing, ensure that you have harmonized every device in the highest possible Sampling rate.
 * Issue persists? Use the `KS` audio drivers instead of `WDM` whenever possible/feasible.
